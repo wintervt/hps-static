@@ -208,11 +208,13 @@
 
     function slot(m, side) {
         var name = side === 1 ? m.p1 : m.p2;
+        var label = side === 1 ? (m.label1 || null) : (m.label2 || null);
         var score = side === 1 ? m.s1 : m.s2;
         var winner = bracketWinner(m);
         var winClass = winner && winner === name ? ' bracket-winner' : '';
-        return '<div class="bracket-slot' + winClass + '">' +
-            '<span class="flex-1 truncate">' + esc(name || 'TBD') + '</span>' +
+        var pendingClass = !name && label ? ' bracket-slot-pending' : '';
+        return '<div class="bracket-slot' + winClass + pendingClass + '">' +
+            '<span class="flex-1 truncate">' + esc(name || label || 'TBD') + '</span>' +
             (score != null ? '<span class="bracket-score">' + score + '</span>' : '') +
         '</div>';
     }

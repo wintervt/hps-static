@@ -230,3 +230,8 @@ body {
 .ch-page .bracket-score {
     @apply ml-auto flex-shrink-0 font-bold tabular-nums;
 }
+.bw-page .bracket-slot-pending,
+.ch-page .bracket-slot-pending {
+    color: rgba(156, 163, 175, 0.55);
+    font-style: italic;
+}
