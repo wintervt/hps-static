@@ -354,6 +354,7 @@
                 var r2 = playerRace(p2);
                 var winner = null;
                 if (game.winner) winner = game.winner;
+                var mapName = week3.maps && week3.maps[idx] ? week3.maps[idx] : null;
 
                 var icon1 = r1
                     ? '<img src="' + raceIcon(r1) + '" class="h-5 w-5 flex-shrink-0 object-contain" alt="">'
@@ -376,6 +377,7 @@
                             (winner
                                 ? '<span class="text-xs text-green-400 font-bold uppercase">W: ' + esc(winner) + '</span>'
                                 : '<span class="text-xs text-gray-500">vs</span>') +
+                            (mapName ? '<div class="mt-1 text-[10px] font-bold uppercase tracking-wider text-purple-300">' + esc(mapName) + '</div>' : '') +
                         '</div>' +
                         '<div class="flex min-w-0 flex-1 items-center justify-end gap-2">' +
                             '<span class="italic-header truncate text-sm ' + p2Class + '">' + esc(p2) + '</span>' +

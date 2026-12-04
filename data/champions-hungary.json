@@ -52,21 +52,23 @@
         "2": {
             "label": "Week 2 \u2013 Second Team Battle",
             "format": "7 \u00d7 BO2",
-            "revealed": false,
+            "revealed": true,
             "matches": [
-                { "p1": "Freeman", "p2": "Sephisto", "s1": null, "s2": null, "startMap": "Washout" },
-                { "p1": "Order", "p2": "Psz", "s1": null, "s2": null, "startMap": "Rainfall" },
-                { "p1": "Nihed", "p2": "RobbyG", "s1": null, "s2": null, "startMap": "At Eternity's Edge" },
-                { "p1": "Cereb", "p2": "Panda", "s1": null, "s2": null, "startMap": "Fear and Faith" },
-                { "p1": "mOsTeN", "p2": "AZTEX", "s1": null, "s2": null, "startMap": "Rorschach" },
-                { "p1": "Milkaa", "p2": "JuGGer", "s1": null, "s2": null, "startMap": "Sanctuary III" },
-                { "p1": "Cheeeeeeeese", "p2": "WiNtER", "s1": null, "s2": null, "startMap": "Blackrock" }
+                { "p1": "Freeman", "p2": "Sephisto", "s1": 2, "s2": 0, "startMap": "Washout" },
+                { "p1": "Order", "p2": "Psz", "s1": 0, "s2": 2, "startMap": "Rainfall" },
+                { "p1": "Nihed", "p2": "RobbyG", "s1": 2, "s2": 0, "startMap": "At Eternity's Edge" },
+                { "p1": "Cereb", "p2": "Panda", "s1": 1, "s2": 1, "startMap": "Fear and Faith" },
+                { "p1": "mOsTeN", "p2": "AZTEX", "s1": 2, "s2": 0, "startMap": "Rorschach" },
+                { "p1": "Milkaa", "p2": "JuGGer", "s1": 1, "s2": 1, "startMap": "Sanctuary III" },
+                { "p1": "Cheeeeeeeese", "p2": "WiNtER", "s1": 0, "s2": 2, "startMap": "Blackrock" }
             ]
         },
         "3": {
             "label": "Week 3 \u2013 All-Kill Championship",
             "format": "BO7 All-Kill",
             "revealed": false,
+            "date": "2024-12-06T17:30:00+01:00",
+            "maps": ["Blackrock", "Sanctuary III", "Lockdown", "At Eternity's Edge", "Washout", "Fear and Faith", "Rorschach"],
             "lineupA": [],
             "lineupB": [],
             "games": []
@@ -82,7 +84,7 @@
         }
     },
     "standings": {
-        "A": 5,
-        "B": 4
+        "A": 10,
+        "B": 8
     }
 }
