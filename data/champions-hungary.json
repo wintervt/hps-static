@@ -69,8 +69,8 @@
             "revealed": false,
             "date": "2024-12-06T17:30:00+01:00",
             "maps": ["Blackrock", "Sanctuary III", "Lockdown", "At Eternity's Edge", "Washout", "Fear and Faith", "Rorschach"],
-            "lineupA": [],
-            "lineupB": [],
+            "lineupA": ["Freeman", "Nihed", "mOsTeN", "Order"],
+            "lineupB": ["Psz", "WiNtER", "RobbyG", "JuGGer"],
             "games": []
         },
         "4": {
