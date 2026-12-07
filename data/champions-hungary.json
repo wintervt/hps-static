@@ -66,12 +66,20 @@
         "3": {
             "label": "Week 3 \u2013 All-Kill Championship",
             "format": "BO7 All-Kill",
-            "revealed": false,
+            "revealed": true,
             "date": "2024-12-06T17:30:00+01:00",
             "maps": ["Blackrock", "Sanctuary III", "Lockdown", "At Eternity's Edge", "Washout", "Fear and Faith", "Rorschach"],
             "lineupA": ["Freeman", "Nihed", "mOsTeN", "Order"],
             "lineupB": ["Psz", "WiNtER", "RobbyG", "JuGGer"],
-            "games": []
+            "games": [
+                { "p1": "Nihed",   "p2": "JuGGer",  "winner": "Nihed"   },
+                { "p1": "Nihed",   "p2": "RobbyG",  "winner": "RobbyG"  },
+                { "p1": "Order",   "p2": "RobbyG",  "winner": "RobbyG"  },
+                { "p1": "mOsTeN",  "p2": "RobbyG",  "winner": "RobbyG"  },
+                { "p1": "Freeman", "p2": "RobbyG",  "winner": "Freeman" },
+                { "p1": "Freeman", "p2": "WiNtER",  "winner": "Freeman" },
+                { "p1": "Freeman", "p2": "Psz",     "winner": "Freeman" }
+            ]
         },
         "4": {
             "label": "Week 4 \u2013 Ace Match",
