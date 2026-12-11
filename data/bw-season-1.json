@@ -101,11 +101,11 @@
             { "p1": "Fazek", "p2": "EaGLe", "s1": null, "s2": null },
             { "p1": "vOrti", "p2": "Advil", "s1": null, "s2": null },
             { "p1": "Skzlime", "p2": "non", "s1": null, "s2": null },
-            { "p1": "Ace", "p2": "WiNtER", "s1": null, "s2": null }
+            { "p1": "Ace", "p2": "WiNtER", "s1": 2, "s2": 0 }
         ],
         "sf": [
             { "p1": null, "p2": null, "s1": null, "s2": null, "label1": "Fazek / EaGLe", "label2": "vOrti / Advil" },
-            { "p1": null, "p2": null, "s1": null, "s2": null, "label1": "Skzlime / non", "label2": "Ace / WiNtER" }
+            { "p1": null, "p2": "Ace", "s1": null, "s2": null, "label1": "Skzlime / non"}
         ],
         "gf": { "p1": null, "p2": null, "s1": null, "s2": null }
     },
@@ -114,11 +114,11 @@
             { "p1": "Lynkoln", "p2": "Capybara", "s1": null, "s2": null },
             { "p1": "OwL!", "p2": "Psz", "s1": null, "s2": null },
             { "p1": "Itzak_Rosenberg", "p2": "Marine", "s1": null, "s2": null },
-            { "p1": "JustRoids", "p2": "Spezza", "s1": null, "s2": null }
+            { "p1": "JustRoids", "p2": "Spezza", "s1": 0, "s2": 2 }
         ],
         "sf": [
             { "p1": null, "p2": null, "s1": null, "s2": null, "label1": "Lynkoln / Capybara", "label2": "OwL! / Psz" },
-            { "p1": null, "p2": null, "s1": null, "s2": null, "label1": "Itzak_Rosenberg / Marine", "label2": "JustRoids / Spezza" }
+            { "p1": null, "p2": "Spezza", "s1": null, "s2": null, "label1": "Itzak_Rosenberg / Marine"}
         ],
         "gf": { "p1": null, "p2": null, "s1": null, "s2": null }
     }
