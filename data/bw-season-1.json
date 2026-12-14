@@ -98,14 +98,14 @@
     },
     "codeSBracket": {
         "qf": [
-            { "p1": "Fazek", "p2": "EaGLe", "s1": null, "s2": null },
-            { "p1": "vOrti", "p2": "Advil", "s1": null, "s2": null },
-            { "p1": "Skzlime", "p2": "non", "s1": null, "s2": null },
+            { "p1": "Fazek", "p2": "EaGLe", "s1": 2, "s2": 0 },
+            { "p1": "vOrti", "p2": "Advil", "s1": 2, "s2": 0 },
+            { "p1": "Skzlime", "p2": "non", "s1": 2, "s2": 1 },
             { "p1": "Ace", "p2": "WiNtER", "s1": 2, "s2": 0 }
         ],
         "sf": [
-            { "p1": null, "p2": null, "s1": null, "s2": null, "label1": "Fazek / EaGLe", "label2": "vOrti / Advil" },
-            { "p1": null, "p2": "Ace", "s1": null, "s2": null, "label1": "Skzlime / non"}
+            { "p1": "Fazek", "p2": "vOrti", "s1": null, "s2": null },
+            { "p1": "Skzlime", "p2": "Ace", "s1": null, "s2": null}
         ],
         "gf": { "p1": null, "p2": null, "s1": null, "s2": null }
     },
