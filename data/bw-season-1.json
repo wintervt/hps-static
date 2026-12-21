@@ -111,14 +111,14 @@
     },
     "codeABracket": {
         "qf": [
-            { "p1": "Lynkoln", "p2": "Capybara", "s1": null, "s2": null },
-            { "p1": "OwL!", "p2": "Psz", "s1": null, "s2": null },
-            { "p1": "Itzak_Rosenberg", "p2": "Marine", "s1": null, "s2": null },
+            { "p1": "Lynkoln", "p2": "Capybara", "s1": 2, "s2": 0 },
+            { "p1": "OwL!", "p2": "Psz", "s1": 2, "s2": 1 },
+            { "p1": "Itzak_Rosenberg", "p2": "Marine", "s1": 0, "s2": 2 },
             { "p1": "JustRoids", "p2": "Spezza", "s1": 0, "s2": 2 }
         ],
         "sf": [
-            { "p1": null, "p2": null, "s1": null, "s2": null, "label1": "Lynkoln / Capybara", "label2": "OwL! / Psz" },
-            { "p1": null, "p2": "Spezza", "s1": null, "s2": null, "label1": "Itzak_Rosenberg / Marine"}
+            { "p1": "Lynkoln", "p2": "OwL!", "s1": null, "s2": null},
+            { "p1": "Marine", "p2": "Spezza", "s1": null, "s2": null}
         ],
         "gf": { "p1": null, "p2": null, "s1": null, "s2": null }
     }
